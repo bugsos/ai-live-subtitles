@@ -1,0 +1,62 @@
+{
+  "audio": {
+    "device_index": null,
+    "sample_rate": 16000,
+    "chunk_ms": 32,
+    "vad_threshold": 0.45,
+    "min_speech_ms": 220,
+    "silence_commit_ms": 280,
+    "max_utterance_sec": 3.0,
+    "show_partial": true,
+    "interim_interval_sec": 0.30,
+    "max_words_per_line": 12
+  },
+  "asr": {
+    "model_dir": "models/faster-whisper-large-v3-turbo",
+    "model_repo": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+    "device": "cuda",
+    "compute_type": "float16",
+    "language": "auto",
+    "beam_size": 3,
+    "interim_beam_size": 1,
+    "no_speech_threshold": 0.62,
+    "log_prob_threshold": -1.0,
+    "compression_ratio_threshold": 2.4
+  },
+  "translator": {
+    "llama_server_exe": "runtime/llama-server.exe",
+    "model_path": "models/HY-MT1.5-7B-Q4_K_M.gguf",
+    "model_repo": "tencent/HY-MT1.5-7B-GGUF",
+    "model_filename": "HY-MT1.5-7B-Q4_K_M.gguf",
+    "host": "127.0.0.1",
+    "port": 18088,
+    "ctx_size": 2048,
+    "gpu_layers": 99,
+    "max_tokens": 160,
+    "temperature": 0.2,
+    "top_p": 0.6,
+    "top_k": 20,
+    "repeat_penalty": 1.05,
+    "context_sentences": 3,
+    "max_glossary_terms_per_call": 12,
+    "translate_partial": false,
+    "target_language": "简体中文"
+  },
+  "ui": {
+    "window_width": 1200,
+    "window_height": 220,
+    "pos_x": null,
+    "pos_y": null,
+    "bg_opacity": 195,
+    "idle_bg_opacity": 0,
+    "show_en": true,
+    "en_font_size": 16,
+    "zh_font_size": 17,
+    "font_family": "Microsoft YaHei UI",
+    "max_history_items": 500,
+    "click_through_default": false,
+    "save_logs": true
+  },
+  "glossary_dir": "glossary",
+  "active_glossary": "00_general.json"
+}

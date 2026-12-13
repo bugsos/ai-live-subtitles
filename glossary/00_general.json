@@ -1,0 +1,7 @@
+{
+  "name": "通用翻译",
+  "description": "适用于电影、YouTube、Twitch、播客、新闻、会议等任意英文内容（无特定领域偏置）",
+  "asr_initial_prompt": "",
+  "asr_corrections": [],
+  "terminology": {}
+}

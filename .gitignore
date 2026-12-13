@@ -1,0 +1,33 @@
+# Local virtual environment
+.venv/
+venv/
+env/
+
+# Large model weights & runtimes (download via src/download_models.py)
+models/
+runtime/
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.wav
+
+# Local runtime config (contains machine-specific paths; see config.example.json)
+config.json
+
+# Runtime logs & subtitle transcripts
+logs/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
